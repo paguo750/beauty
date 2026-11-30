@@ -1,0 +1,845 @@
+/* ぱぐ美 (beauty.pug-o.jp) — 投資のしっぽ (invest.pug-o.jp) の style.css を土台に、美容サイト用の配色で作成 */
+:root {
+  --navy: #a83a5c;
+  --navy-dark: #7c2a44;
+  --ink: #2e2226;
+  --muted: #75616a;
+  --line: #ecd9df;
+  --bg: #ffffff;
+  --bg-soft: #faf1f4;
+  --accent: #a83a5c;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font-family: "Hiragino Kaku Gothic ProN", "Hiragino Sans",
+    "Yu Gothic Medium", "Yu Gothic", YuGothic,
+    "Noto Sans JP", "Meiryo", sans-serif;
+  font-size: 16px;
+  line-height: 1.9;
+}
+
+/* ---------- header ---------- */
+.site-header {
+  border-bottom: 3px solid var(--navy);
+  background: #fff;
+}
+
+.header-inner {
+  max-width: 64em;
+  margin: 0 auto;
+  padding: 14px 20px 10px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px 28px;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  text-decoration: none;
+  color: var(--navy);
+}
+
+.brand-logo {
+  width: 110px;
+  height: auto;
+  display: block;
+}
+
+.brand-text {
+  font-size: 1.25rem;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  line-height: 1.35;
+}
+
+.brand-text small {
+  display: block;
+  font-size: 0.72rem;
+  font-weight: 400;
+  color: var(--muted);
+  letter-spacing: 0.08em;
+}
+
+.site-nav {
+  margin-left: auto;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 18px;
+}
+
+.site-nav a {
+  color: var(--ink);
+  text-decoration: none;
+  font-size: 0.95rem;
+  padding: 4px 2px;
+  border-bottom: 2px solid transparent;
+}
+
+.site-nav a:hover,
+.site-nav a:focus {
+  color: var(--navy);
+  border-bottom-color: var(--navy);
+}
+
+/* ---------- layout ---------- */
+.wrap {
+  max-width: 46em;
+  margin: 0 auto;
+  padding: 28px 20px 56px;
+}
+
+section {
+  margin-bottom: 44px;
+}
+
+h1 {
+  font-size: 1.7rem;
+  line-height: 1.5;
+  color: var(--navy-dark);
+  margin: 0 0 14px;
+}
+
+h2 {
+  font-size: 1.3rem;
+  line-height: 1.5;
+  color: var(--navy);
+  border-bottom: 2px solid var(--navy);
+  padding-bottom: 6px;
+  margin: 0 0 16px;
+}
+
+h3 {
+  font-size: 1.08rem;
+  line-height: 1.6;
+  margin: 0 0 6px;
+  color: var(--navy-dark);
+}
+
+p {
+  margin: 0 0 14px;
+}
+
+ul,
+ol {
+  margin: 0 0 14px;
+  padding-left: 1.4em;
+}
+
+li {
+  margin-bottom: 6px;
+}
+
+a {
+  color: var(--navy);
+}
+
+.lead {
+  font-size: 1.05rem;
+  color: var(--ink);
+}
+
+/* ---------- hero / hub head ---------- */
+.hero {
+  background: var(--bg-soft);
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  padding: 26px 24px 12px;
+}
+
+.hub-eyebrow {
+  font-size: 0.8rem;
+  letter-spacing: 0.14em;
+  color: var(--muted);
+  margin-bottom: 4px;
+}
+
+.mascot-spot {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  border-top: 1px dashed var(--line);
+  padding-top: 14px;
+  margin-top: 18px;
+}
+
+.mascot-spot img {
+  width: 110px;
+  height: auto;
+  flex-shrink: 0;
+}
+
+.mascot-spot p {
+  font-size: 0.9rem;
+  color: var(--muted);
+  margin: 0;
+}
+
+/* ---------- exam cards ---------- */
+.exam-cards {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 16px;
+}
+
+@media (min-width: 40em) {
+  .exam-cards {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+.exam-card {
+  display: block;
+  border: 1px solid var(--line);
+  border-top: 4px solid var(--navy);
+  border-radius: 6px;
+  padding: 18px 18px 14px;
+  text-decoration: none;
+  color: var(--ink);
+  background: #fff;
+}
+
+.exam-card:hover,
+.exam-card:focus {
+  background: var(--bg-soft);
+}
+
+.exam-card h3 {
+  font-size: 1.15rem;
+}
+
+.exam-meta {
+  font-size: 0.82rem;
+  color: var(--muted);
+  margin-bottom: 10px;
+}
+
+.exam-card p {
+  font-size: 0.94rem;
+}
+
+.card-link {
+  font-size: 0.9rem;
+  font-weight: 700;
+  color: var(--navy);
+}
+
+/* ---------- steps ---------- */
+.steps li {
+  margin-bottom: 10px;
+}
+
+/* ---------- field list ---------- */
+.field-list {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 14px;
+  margin-bottom: 14px;
+}
+
+.field-item {
+  border: 1px solid var(--line);
+  border-left: 4px solid var(--navy);
+  border-radius: 4px;
+  padding: 14px 18px 6px;
+  background: #fff;
+}
+
+.field-item p {
+  font-size: 0.95rem;
+}
+
+/* ---------- operator ---------- */
+.operator-box {
+  display: flex;
+  gap: 18px;
+  align-items: flex-start;
+}
+
+.operator-box img {
+  width: 110px;
+  height: auto;
+  flex-shrink: 0;
+}
+
+@media (max-width: 34em) {
+  .operator-box {
+    flex-direction: column;
+  }
+}
+
+/* ---------- misc ---------- */
+.policy-meta {
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+
+.notfound {
+  text-align: center;
+  padding: 30px 0;
+}
+
+.back-top {
+  display: inline-block;
+  background: var(--navy);
+  color: #fff;
+  text-decoration: none;
+  padding: 10px 26px;
+  border-radius: 6px;
+  font-weight: 700;
+}
+
+.back-top:hover,
+.back-top:focus {
+  background: var(--navy-dark);
+}
+
+/* AdSense slot placeholder (enabled after review approval) */
+.ad-slot {
+  display: none;
+}
+
+/* ---------- footer ---------- */
+.site-footer {
+  border-top: 1px solid var(--line);
+  background: var(--bg-soft);
+}
+
+.footer-inner {
+  max-width: 64em;
+  margin: 0 auto;
+  padding: 22px 20px 28px;
+  text-align: center;
+}
+
+.footer-nav {
+  display: flex;
+  justify-content: center;
+  gap: 24px;
+  margin-bottom: 8px;
+}
+
+.footer-nav a {
+  color: var(--ink);
+  text-decoration: none;
+  font-size: 0.9rem;
+}
+
+.footer-nav a:hover,
+.footer-nav a:focus {
+  color: var(--navy);
+  text-decoration: underline;
+}
+
+.copyright {
+  font-size: 0.82rem;
+  color: var(--muted);
+  margin: 0;
+}
+
+@media (max-width: 34em) {
+  .brand-text {
+    font-size: 1.05rem;
+  }
+
+  .site-nav {
+    margin-left: 0;
+  }
+
+  h1 {
+    font-size: 1.45rem;
+  }
+}
+
+/* 一問一答ドリル (2026-11-25) */
+.crumbs{font-size:.85rem;color:#75616a;margin:18px 0 6px}
+.qa-list{margin:20px 0}
+.qa-item{border:1px solid #ecd9df;border-radius:10px;padding:16px 18px;margin:0 0 14px;background:#fff}
+.qa-q{margin:0 0 10px;font-weight:600;line-height:1.8}
+.qa-num{display:inline-block;background:#a83a5c;color:#fff;font-size:.78rem;border-radius:6px;padding:1px 8px;margin-right:8px;vertical-align:2px}
+.qa-a summary{cursor:pointer;color:#a83a5c;font-weight:600;border:1px solid #a83a5c;border-radius:8px;display:inline-block;padding:4px 14px;font-size:.9rem}
+.qa-a[open ] summary{margin-bottom:10px}
+.qa-ans{border-top:1px dashed #e3c8d1;padding-top:10px;line-height:1.9}
+.set-list li{margin:8px 0}
+.set-nav{margin:26px 0;font-size:.95rem}
+.field-drill{margin-top:8px}
+/* ---------- invest additions ---------- */
+.brand-text-only {
+  font-size: 1.25rem;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  line-height: 1.35;
+  color: var(--navy);
+}
+
+.brand-text-only small {
+  display: block;
+  font-size: 0.72rem;
+  font-weight: 400;
+  color: var(--muted);
+  letter-spacing: 0.08em;
+}
+
+/* news */
+.news-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.news-list li {
+  border-bottom: 1px solid var(--line);
+  padding: 10px 2px;
+  margin: 0;
+}
+
+.news-list li:last-child {
+  border-bottom: none;
+}
+
+.news-date {
+  color: var(--muted);
+  font-size: 0.85rem;
+  white-space: nowrap;
+}
+
+.edition-meta {
+  color: var(--muted);
+  font-size: 0.9rem;
+  margin-bottom: 6px;
+}
+
+.points-box {
+  background: var(--bg-soft);
+  border: 1px solid var(--line);
+  border-left: 4px solid var(--navy);
+  border-radius: 4px;
+  padding: 14px 18px 6px;
+  margin: 18px 0;
+}
+
+.points-box h2 {
+  border: none;
+  font-size: 1.05rem;
+  margin-bottom: 8px;
+  padding: 0;
+}
+
+.related-news, .related-zukan {
+  margin: 26px 0 6px;
+}
+
+.related-news h2, .related-zukan h2 {
+  font-size: 1.1rem;
+  margin-bottom: 10px;
+}
+
+.related-news .article-card {
+  margin-bottom: 10px;
+}
+
+.related-zukan ul {
+  margin: 0;
+  padding-left: 1.2em;
+  line-height: 2.0;
+}
+
+.src {
+  font-size: 0.88rem;
+  color: var(--muted);
+}
+
+.figures {
+  font-size: 0.92rem;
+  background: #fdf6e0;
+  border: 1px solid #e8dcb0;
+  border-radius: 4px;
+  padding: 8px 14px;
+}
+
+.tag-list {
+  margin: 14px 0 4px;
+}
+
+.tag-chip {
+  display: inline-block;
+  border: 1px solid var(--navy);
+  color: var(--navy);
+  border-radius: 999px;
+  padding: 1px 12px;
+  margin: 0 6px 6px 0;
+  font-size: 0.85rem;
+  text-decoration: none;
+}
+
+.tag-chip:hover,
+.tag-chip:focus {
+  background: var(--bg-soft);
+}
+
+/* 方式Aトグル（<details>）：JS不要で開閉でき、JS無効でも内容に辿れる */
+.more-list {
+  margin: 10px 0 6px;
+}
+
+.more-list > summary {
+  display: inline-block;
+  border: 1px solid var(--navy);
+  background: var(--bg-soft);
+  color: var(--navy);
+  border-radius: 999px;
+  padding: 4px 18px;
+  font-size: 0.9rem;
+  cursor: pointer;
+  list-style: none;
+}
+
+.more-list > summary::-webkit-details-marker {
+  display: none;
+}
+
+.more-list > summary:hover,
+.more-list > summary:focus {
+  background: var(--line);
+}
+
+.more-list[open ] > summary {
+  margin-bottom: 10px;
+}
+
+.tag-more-btn {
+  margin-top: 10px;
+  border: 1px solid var(--navy);
+  background: var(--bg-soft);
+  color: var(--navy);
+  border-radius: 999px;
+  padding: 4px 18px;
+  font-size: 0.9rem;
+  cursor: pointer;
+}
+
+.tag-more-btn:hover,
+.tag-more-btn:focus {
+  background: var(--line);
+}
+
+.archive-list {
+  list-style: none;
+  margin: 0 0 14px;
+  padding: 0;
+}
+
+.archive-list li {
+  border-bottom: 1px solid var(--line);
+  padding: 8px 2px;
+  margin: 0;
+}
+
+.muted {
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+
+/* disclaimer */
+.disclaimer {
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  background: var(--bg-soft);
+  padding: 14px 18px 4px;
+  margin: 26px 0 10px;
+  font-size: 0.86rem;
+  color: var(--muted);
+}
+
+.disclaimer h2 {
+  font-size: 0.95rem;
+  border: none;
+  padding: 0;
+  margin-bottom: 8px;
+  color: var(--navy-dark);
+}
+
+/* zukan */
+.metric-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 0 0 16px;
+  font-size: 0.96rem;
+}
+
+.metric-table th,
+.metric-table td {
+  border: 1px solid var(--line);
+  padding: 8px 12px;
+  text-align: left;
+  vertical-align: top;
+}
+
+.metric-table th {
+  background: var(--bg-soft);
+  width: 38%;
+  font-weight: 600;
+}
+
+.metric-note {
+  display: block;
+  font-size: 0.82rem;
+  color: var(--muted);
+}
+
+.data-meta {
+  font-size: 0.9rem;
+  color: var(--muted);
+  border-top: 1px dashed var(--line);
+  padding-top: 10px;
+}
+
+.zukan-nav {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin: 20px 0 4px;
+  font-size: 0.95rem;
+}
+
+.related-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.related-list li {
+  margin: 0;
+}
+
+.coming-soon {
+  display: inline-block;
+  background: var(--navy);
+  color: #fff;
+  font-weight: 700;
+  border-radius: 6px;
+  padding: 6px 18px;
+  font-size: 0.95rem;
+}
+
+.screen-placeholder {
+  border: 2px dashed var(--line);
+  border-radius: 8px;
+  background: var(--bg-soft);
+  color: var(--muted);
+  text-align: center;
+  padding: 42px 16px;
+  margin: 0 0 16px;
+  font-size: 0.92rem;
+}
+
+/* --- zukan visuals --- */
+.zukan-banner { width: 100%; height: auto; border-radius: 10px; margin: 0.4em 0 1em; display: block; }
+.zukan-hero { width: 100%; height: auto; border-radius: 10px; margin: 1em 0 0.2em; display: block; }
+.article-card .zukan-thumb { width: 84px; height: 63px; object-fit: cover; border-radius: 6px; float: left; margin-right: 0.8em; }
+.mbar { display: block; height: 8px; background: #e8e2d0; border-radius: 4px; margin-top: 0.35em; max-width: 260px; }
+.mbar > span { display: block; height: 100%; background: #c9a227; border-radius: 4px; }
+.cmp-chart { background: #f7f4ea; border: 1px solid #e3dcc4; border-radius: 10px; padding: 1em 1.1em; margin: 1em 0; }
+.cmp-chart h3 { margin: 0.1em 0 0.7em; font-size: 1rem; }
+.cmp-row { display: flex; align-items: center; gap: 0.6em; margin: 0.35em 0; }
+.cmp-name { flex: 0 0 9.5em; font-size: 0.88rem; }
+.cmp-bar { flex: 1; height: 12px; background: #e8e2d0; border-radius: 6px; }
+.cmp-bar > span { display: block; height: 100%; background: #a83a5c; border-radius: 6px; }
+.cmp-val { flex: 0 0 4.2em; text-align: right; font-weight: 700; font-size: 0.9rem; }
+.cmp-note { font-size: 0.8rem; color: #666; margin: 0.6em 0 0; }
+.trend-box { margin: 1.4em 0; }
+.trend-svg { width: 100%; height: auto; background: #fbf9f3; border: 1px solid #e3dcc4; border-radius: 10px; }
+.trend-label { font-size: 12px; fill: #666; }
+@media (max-width: 560px) { .cmp-name { flex-basis: 7em; } }
+.stars { color: #c9a227; letter-spacing: 0.08em; white-space: nowrap; }
+.article-risk { display: block; font-size: 0.85rem; color: #555; margin-top: 0.25em; }
+.risk-box { background: #f7f4ea; border: 1px solid #e3dcc4; border-radius: 10px; padding: 0.4em 1.1em 1em; margin: 1.2em 0; }
+.risk-legend { margin: 1.6em 0; }
+.risk-legend li { margin: 0.35em 0; }
+.nature-row { margin: 0.7em 0; line-height: 1.7; }
+
+/* --- readability overhaul (mobile-first, zukan + cards) --- */
+.article-list { display: flex; flex-direction: column; gap: 12px; }
+.article-card {
+  display: flex; gap: 12px; align-items: flex-start;
+  background: #fff; border: 1px solid var(--line); border-radius: 12px;
+  padding: 12px 14px; text-decoration: none; color: var(--ink);
+  box-shadow: 0 1px 3px rgba(22, 41, 63, 0.07);
+}
+.article-card .card-body { flex: 1; min-width: 0; display: block; }
+.article-card .zukan-thumb {
+  float: none; flex: 0 0 104px; width: 104px; height: 78px;
+  object-fit: cover; border-radius: 8px; margin: 0;
+}
+.article-card .article-headline {
+  display: block; font-size: 1.06rem; font-weight: 700;
+  line-height: 1.5; color: var(--navy-dark);
+}
+.article-card .article-meta {
+  display: block; font-size: 0.86rem; color: var(--muted);
+  line-height: 1.6; margin-top: 2px;
+}
+.article-card .article-risk { font-size: 0.92rem; color: var(--ink); margin-top: 5px; }
+.article-card .article-summary { display: block; font-size: 0.92rem; color: var(--ink); line-height: 1.7; margin-top: 5px; }
+.related-tags { margin-top: 34px; }
+.related-tags h2 { font-size: 1.15rem; line-height: 1.4; color: var(--navy-dark); border-left: 5px solid var(--navy); padding-left: 10px; margin: 0 0 12px; }
+.zukan-group { margin-bottom: 42px; }
+.zukan-group > h2 {
+  font-size: 1.32rem; line-height: 1.4; color: var(--navy-dark);
+  border-left: 5px solid var(--navy); padding-left: 10px; margin: 0 0 14px;
+}
+.zukan-banner { aspect-ratio: 16 / 7; object-fit: cover; }
+.trend-label { font-size: 15px; }
+.risk-legend li { line-height: 1.7; margin: 0.5em 0; }
+@media (max-width: 560px) {
+  .wrap { padding: 22px 16px 48px; }
+  .article-card { padding: 12px; gap: 10px; }
+  .article-card .zukan-thumb { flex-basis: 88px; width: 88px; height: 66px; }
+  .cmp-chart { padding: 14px; }
+  .cmp-row { flex-wrap: wrap; gap: 3px 10px; margin: 0.6em 0; }
+  .cmp-name { flex: 1 1 100%; font-size: 0.93rem; font-weight: 600; }
+  .cmp-bar { flex: 1; height: 14px; }
+  .cmp-val { flex: 0 0 auto; font-size: 0.96rem; }
+  .metric-table, .metric-table tbody, .metric-table tr,
+  .metric-table th, .metric-table td { display: block; width: 100%; }
+  .metric-table tr { border: 1px solid var(--line); border-bottom: none; padding: 6px 0 10px; }
+  .metric-table tr:last-child { border-bottom: 1px solid var(--line); }
+  .metric-table th, .metric-table td { border: none; padding: 2px 14px; }
+  .metric-table th { background: none; font-size: 0.87rem; color: var(--muted); padding-top: 6px; }
+  .metric-table td { font-size: 1.03rem; line-height: 1.65; }
+  .metric-note { font-size: 0.86rem; line-height: 1.6; }
+  .mbar { max-width: none; }
+}
+
+/* --- redesign 2026-11-26: distinct serious identity (dark brown + cream + bronze, serif) --- */
+:root {
+  --navy: #4a3220;
+  --navy-dark: #2a1a10;
+  --ink: #262019;
+  --muted: #77694f;
+  --line: #d9cbae;
+  --bg: #f6f1e6;
+  --bg-soft: #ece1cb;
+  --accent: #4a3220;
+  --gold: #a9713f;
+}
+body { background: var(--bg); }
+h1, h2, h3, .brand-text-only, .article-headline, .zukan-name {
+  font-family: "Hiragino Mincho ProN", "Hiragino Mincho Pro", "Yu Mincho",
+    YuMincho, "Noto Serif CJK JP", "Noto Serif JP", serif;
+}
+.site-header { background: var(--navy-dark); border-bottom: 3px solid var(--gold); }
+.brand, .brand-text-only { color: #f7efdc; text-decoration: none; }
+.brand-text-only small { color: #cdb28a; }
+.site-nav a { color: #f0e4c8; }
+.site-nav a:hover { color: #ffffff; text-decoration: underline; text-decoration-color: var(--gold); }
+.site-footer { background: var(--navy-dark); }
+.site-footer, .site-footer .copyright { color: #dcc7a2; }
+.footer-nav a { color: #f4ead2; }
+.article-card {
+  border-radius: 3px; box-shadow: none; background: #fffdf7;
+  border-color: var(--line);
+}
+.article-card .article-headline { color: var(--navy-dark); }
+.hero, .points-box, .risk-box, .nature-box { background: #fffdf7; border-color: var(--line); border-radius: 3px; }
+.tag-chip, .tag-mini { border-radius: 3px; }
+.metric-table th { background: var(--bg-soft); }
+.zukan-banner { border-radius: 3px; }
+/* zukan list table */
+.zukan-table-wrap { overflow-x: auto; }
+.zukan-table {
+  width: 100%; border-collapse: collapse; background: #fffdf7;
+  border: 1px solid var(--line); font-size: 0.95rem;
+}
+.zukan-table th, .zukan-table td {
+  border-bottom: 1px solid var(--line); padding: 10px 12px;
+  text-align: left; vertical-align: top; line-height: 1.6;
+}
+.zukan-table thead th {
+  background: var(--navy-dark); color: #f7efdc; font-weight: 600;
+  font-size: 0.88rem; white-space: nowrap;
+}
+.zukan-table tbody tr:hover { background: #faf1f4; }
+.zukan-name { font-weight: 700; color: var(--navy-dark); font-size: 1.02rem; }
+@media (max-width: 560px) {
+  .zukan-table, .zukan-table tbody, .zukan-table tr, .zukan-table td { display: block; width: 100%; }
+  .zukan-table thead { display: none; }
+  .zukan-table tr { border-bottom: 2px solid var(--line); padding: 8px 0 10px; }
+  .zukan-table td { border-bottom: none; padding: 3px 14px; }
+  .zukan-table td::before {
+    content: attr(data-label); display: block;
+    font-size: 0.78rem; color: var(--muted); margin-bottom: 1px;
+  }
+  .zukan-table td:first-child::before { display: none; }
+}
+
+/* footer paguo accent (small, subtle) */
+.site-footer{position:relative;}
+.footer-paguo{position:absolute;right:10px;bottom:0;width:104px;height:auto;opacity:.92;pointer-events:none;}
+@media (max-width:640px){.footer-paguo{width:76px;right:4px;}}
+
+/* header paguo accent */
+.brand{display:inline-flex;align-items:center;gap:10px;}
+.header-paguo{width:48px;height:48px;flex:none;}
+@media (max-width:640px){.header-paguo{width:38px;height:38px;}}
+
+/* ---- しくみ解説・比較表（2026-11-30 追加） ---- */
+.flow-diagram { margin: 14px 0 18px; }
+.flow-step {
+  border: 1px solid #c8d4e2; border-radius: 10px; background: #f2f6fb;
+  padding: 10px 14px; line-height: 1.7;
+}
+.flow-arrow { text-align: center; color: #a83a5c; font-size: .8rem; margin: 4px 0; }
+.example-box {
+  border: 1px solid #d9c9a3; border-radius: 10px; background: #fdf8ec;
+  padding: 12px 16px; margin: 14px 0 18px;
+}
+.example-box h3 { margin: 0 0 8px; font-size: 1rem; }
+.example-box p { margin: 6px 0; line-height: 1.8; }
+.points-box h3 { margin: 0 0 8px; font-size: 1.05rem; }
+.data-table { width: 100%; border-collapse: collapse; margin: 10px 0 18px; font-size: .95rem; }
+.data-table caption { text-align: left; font-weight: 600; padding: 6px 0; }
+.data-table th, .data-table td { border: 1px solid #ecd9df; padding: 8px 10px; text-align: left; line-height: 1.6; }
+.data-table thead th { background: #f9e9ef; }
+.zukan-more { margin: 10px 0 4px; }
+
+/* ---------- beauty additions ---------- */
+.source-note {
+  border: 1px solid var(--line);
+  background: var(--bg-soft);
+  border-radius: 6px;
+  padding: 10px 16px;
+  margin: 30px 0 6px;
+  font-size: 0.88rem;
+  color: var(--muted);
+  line-height: 1.8;
+}
+.source-note p { margin: 0; }
+.post-meta { color: var(--muted); font-size: 0.9rem; margin: 0 0 6px; }
+.post-title { margin-top: 0; }
+.post-summary {
+  background: var(--bg-soft);
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  padding: 12px 18px;
+  margin: 0 0 26px;
+}
+.post-summary p { margin: 0; }
+.post-sources ul { margin: 0; padding-left: 1.2em; line-height: 2.0; }
