@@ -875,3 +875,27 @@ h2 { font-size: 1.45rem; padding-bottom: 9px; margin-bottom: 20px; }
 .site-footer { border-top: 3px solid var(--navy); }
 .footer-nav a { display: inline-block; padding: 8px 16px; border: 1.5px solid var(--line); border-radius: 999px; margin: 0 5px 10px; text-decoration: none; background: #ffffff; }
 .zukan-banner { border-radius: 14px; }
+
+/* ===== top redesign 2026-12-05 (stage 1 pattern) ===== */
+.stat-strip { display: flex; gap: 8px; overflow-x: auto; padding: 12px 0 4px; -webkit-overflow-scrolling: touch; }
+.stat-cell { flex: 0 0 auto; background: #fff; border: 1px solid var(--line); border-radius: 12px; padding: 8px 14px; display: flex; flex-direction: column; line-height: 1.35; }
+.stat-num { font-weight: 800; font-size: 1.05rem; color: var(--accent-dark, #7c2a44); }
+.stat-lab { font-size: .72rem; color: var(--muted); }
+.jump-nav { display: flex; gap: 8px; overflow-x: auto; padding: 10px 0 2px; -webkit-overflow-scrolling: touch; }
+.jump-nav a { flex: 0 0 auto; background: var(--accent-dark, #7c2a44); color: #fff; text-decoration: none; font-size: .84rem; font-weight: 600; padding: 7px 14px; border-radius: 999px; }
+.sec-kicker { font-size: .72rem; letter-spacing: .22em; font-weight: 700; color: var(--accent, #a83a5c); margin: 26px 0 2px; }
+.flag-lead { line-height: 1.9; margin: 0 0 16px; }
+.flag-grid { display: grid; grid-template-columns: 1fr; gap: 12px; }
+@media (min-width: 640px) { .flag-grid { grid-template-columns: 1fr 1fr; } }
+.flag-card { display: block; background: #fff; border: 1px solid var(--line); border-radius: 16px; padding: 20px 22px; text-decoration: none; color: var(--ink); box-shadow: 0 2px 5px rgba(124,42,68,.07), 0 14px 30px rgba(124,42,68,.07); }
+.flag-main { background: linear-gradient(135deg, #7c2a44, #a83a5c); color: #fff5f7; border: none; }
+.flag-main .flag-head { color: #fff; } .flag-main .flag-desc { color: #f6d9e0; } .flag-main .card-link { color: #ffd9e2; }
+.flag-tag { display: inline-block; font-size: .72rem; font-weight: 700; letter-spacing: .1em; background: #d77a9a; color: #fff; padding: 3px 10px; border-radius: 999px; margin-bottom: 10px; }
+.flag-head { display: block; font-size: 1.24rem; font-weight: 700; color: var(--accent-dark, #7c2a44); margin-bottom: 8px; }
+.flag-desc { display: block; font-size: .9rem; line-height: 1.8; margin-bottom: 10px; }
+.pick-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 12px; }
+.pick-card { display: block; background: #fff; border: 1px solid var(--line); border-radius: 14px; padding: 16px 18px; text-decoration: none; color: var(--ink); box-shadow: 0 2px 5px rgba(124,42,68,.06); }
+.pick-name { display: block; font-weight: 800; font-size: 1.05rem; color: var(--accent-dark, #7c2a44); margin-bottom: 6px; }
+.pick-what { display: block; font-size: .85rem; line-height: 1.75; margin-bottom: 10px; }
+.pick-chips { display: block; }
+.pick-chip { display: inline-block; font-size: .74rem; background: var(--bg-soft); border: 1px solid var(--line); border-radius: 999px; padding: 2px 9px; margin: 0 4px 4px 0; }
