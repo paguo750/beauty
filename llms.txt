@@ -8,4 +8,4 @@
 - [トップ](https://beauty.pug-o.jp/): 美容解説の入口
 - [成分図鑑](https://beauty.pug-o.jp/zukan/): 化粧品成分の解説
 - [美容の解説](https://beauty.pug-o.jp/learn/): スキンケア等の基礎解説
-- [運営者情報](https://beauty.pug-o.jp/about/): サイト概要
+- [サイト情報](https://beauty.pug-o.jp/about/): サイト概要
